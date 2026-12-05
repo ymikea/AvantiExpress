@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="pill">Trusted money transfer</span>
+      <h1>Send money home, <em>fast</em> and worry-free.</h1>
+      <p class="lead">Fast, reliable remittance to locations across the world, with clear fees and friendly service.</p>
+      <div class="actions"><a class="btn" href="services.html">Explore services →</a><a class="btn ghost" href="contact.html">Talk to us</a></div>
+    </div>
+    <div class="hero-img"><img src="{{ hero_img }}" alt="Harbor city skyline"><div class="float-card"><b>Sent ✓</b><span>Delivered in minutes</span></div></div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="center">Why choose us</h2>
+  <div class="grid3">
+    {% for t, d, ic in why %}
+    <article class="card"><div class="ico">{{ loop.index }}</div><h3>{{ t }}</h3><p>{{ d }}</p></article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="tint">
+  <div class="wrap section">
+    <h2 class="center">Advantages</h2>
+    <div class="grid3">
+      {% for t, d in advantages %}
+      <div class="adv"><span class="num">0{{ loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p></div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="center">Our services</h2>
+  <p class="center sub">A reliable and convenient way to get money to your beneficiaries.</p>
+  <div class="grid3">
+    {% for t, d in services %}
+    <a class="svc" href="services.html"><h3>{{ t }}</h3><p>{{ d }}</p><span>Learn more →</span></a>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="wrap section">
+  <div class="cta"><div><h2>Find a location near you</h2><p>Visit us to send or collect.</p></div><a class="btn light" href="contact.html">Locate us →</a></div>
+</section>
+{% endblock %}

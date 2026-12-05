@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head"><div class="wrap"><h1>Our services</h1><p class="lead">Simple ways to send, receive and exchange money.</p></div></section>
+<section class="wrap section"><div class="grid3">
+  {% for s in services %}
+  <article class="photo-card"><img src="{{ s.img }}" alt="{{ s.name }}" loading="lazy"><div><h3>{{ s.name }}</h3><p>{{ s.desc }}</p></div></article>
+  {% endfor %}
+</div></section>
+{% endblock %}

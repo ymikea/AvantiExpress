@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="page-head"><div class="wrap"><h1>About us</h1><p class="lead">Connecting families and communities across borders.</p></div></section>
+<section class="wrap section split">
+  <img class="round" src="{{ img }}" alt="Our team">
+  <div><h2>Built on trust</h2><p>Placeholder text: tell your story here — who you are, where you operate and why customers rely on you.</p>
+    {% for t, d in values %}<div class="adv"><span class="num">0{{ loop.index }}</span><h3>{{ t }}</h3><p>{{ d }}</p></div>{% endfor %}</div>
+</section>
+{% endblock %}
