@@ -1,6 +1,5 @@
 {
-  "framework": null,
-  "buildCommand": null,
-  "installCommand": null,
-  "outputDirectory": "docs"
+  "functions": {
+    "app.py": { "includeFiles": "docs/**" }
+  }
 }
