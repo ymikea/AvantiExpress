@@ -3,9 +3,9 @@
 @theme {
   --color-ink: #0e1a2b;
   --color-muted: #5b6678;
-  --color-paper: #fbfaf7;
+  --color-paper: #ffffff;
   --color-teal: #0f766e;
-  --color-deep: #0b2a2e;
+  --color-deep: #0b2447;
   --color-sun: #ff7a45;
   --color-mist: #eef6f4;
   --font-sans: "Plus Jakarta Sans Variable", system-ui, sans-serif;
@@ -20,4 +20,21 @@ html {
 body {
   background: var(--color-paper);
   color: var(--color-ink);
+}
+
+@keyframes marquee {
+  to { transform: translateX(-50%); }
+}
+
+.marquee-track {
+  animation: marquee 30s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+  html { scroll-behavior: auto; }
 }

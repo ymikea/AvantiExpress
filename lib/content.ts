@@ -1,60 +1,134 @@
-// Edit this file to change copy, contact details and images. All values are placeholders.
+// Central, editable site configuration. Update contact, licensing and stats here.
 const img = (seed: string, w = 800, h = 600) =>
   `https://picsum.photos/seed/${seed}/${w}/${h}`;
 
 export const site = {
   name: "Avanti Express",
-  tagline: "Money transfer, made effortless.",
+  tagline: "Fast, transparent money transfer for families and businesses.",
   email: "hello@example.com",
   phone: "+1 (555) 010-2030",
   whatsapp: "15550102030",
   address: "100 Harbor Way, Suite 4, Your City",
+  // Shown in the footer when not empty, e.g. "Licensed money service business · Reg. No. 123456"
+  licence: "",
   hours: [
-    ["Saturday – Thursday", "8:00 AM – 6:00 PM"],
-    ["Friday", "Closed"],
+    ["Sat – Thu", "8:00 AM – 6:00 PM"],
+    ["Fri", "Closed"],
+  ],
+  social: [
+    { label: "Facebook", href: "#" },
+    { label: "Instagram", href: "#" },
+    { label: "X", href: "#" },
   ],
 };
 
 export const nav = [
-  { href: "#home", label: "Home" },
-  { href: "#services", label: "Services" },
-  { href: "#about", label: "About Us" },
-  { href: "#locations", label: "Locations" },
-  { href: "#contact", label: "Contact" },
+  { href: "/", label: "Home" },
+  { href: "/about", label: "About" },
+  { href: "/services", label: "Services" },
+  { href: "/locations", label: "Locations" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export const destinations = [
-  { name: "London", src: img("avanti-london", 600, 760) },
-  { name: "Nairobi", src: img("avanti-nairobi", 600, 760) },
-  { name: "Toronto", src: img("avanti-toronto", 600, 760) },
-  { name: "Sydney", src: img("avanti-sydney", 600, 760) },
+  { name: "London", src: img("avanti-london", 1000, 800) },
+  { name: "Nairobi", src: img("avanti-nairobi", 1000, 800) },
+  { name: "Toronto", src: img("avanti-toronto", 1000, 800) },
+  { name: "Sydney", src: img("avanti-sydney", 1000, 800) },
 ];
 
 export const why = [
-  { title: "Fast", text: "Transfers are available when you need them.", icon: "bolt" },
-  { title: "Secure", text: "Modern technology safeguards every transfer.", icon: "shield" },
-  { title: "Private", text: "Your data stays in safe hands.", icon: "lock" },
+  { title: "Fast", text: "Transfers are available for pickup or deposit within minutes in most corridors.", icon: "bolt" },
+  { title: "Secure", text: "Bank-grade encryption and identity checks protect every transfer.", icon: "shield" },
+  { title: "Privacy", text: "We never sell your data. What you share stays between you and us.", icon: "lock" },
 ] as const;
 
 export const advantages = [
-  { title: "Global reach", text: "Send to many destinations worldwide.", icon: "globe" },
-  { title: "Low fees", text: "Competitive fees and exchange rates.", icon: "tag" },
-  { title: "Instant notifications", text: "Know the moment money arrives.", icon: "bell" },
-  { title: "24/7 support", text: "Friendly help whenever you need it.", icon: "chat" },
+  { title: "Global reach", text: "Payout partners across multiple continents.", icon: "globe" },
+  { title: "Low fees", text: "Clear, competitive fees and fair exchange rates.", icon: "tag" },
+  { title: "Instant notifications", text: "Get updates the moment money is sent and received.", icon: "bell" },
+  { title: "24/7 support", text: "Real people ready to help, any time you need us.", icon: "headset" },
 ] as const;
 
 export const services = [
-  { title: "Send Money", text: "Send cash to multiple locations for pickup." },
-  { title: "Cash Pickup", text: "Collect cash from locations around the world." },
-  { title: "Bank Transfer", text: "Send funds securely to bank accounts." },
-  { title: "Mobile Money", text: "Transfer money to mobile wallets." },
-  { title: "Currency Exchange", text: "Exchange currencies at competitive rates." },
-];
+  {
+    title: "Send Money", icon: "send",
+    text: "Send cash to multiple locations for pickup.",
+    long: "Send money to loved ones or business partners in minutes. Choose the amount, pick the payout method and we handle the rest.",
+    features: ["Competitive, upfront fees", "Same-day availability in most corridors", "Reference number for easy tracking"],
+  },
+  {
+    title: "Cash Pickup", icon: "banknote",
+    text: "Collect cash from locations around the world.",
+    long: "Recipients collect cash at a convenient payout location with a reference number and valid ID.",
+    features: ["Thousands of payout points", "Extended opening hours", "No bank account needed"],
+  },
+  {
+    title: "Bank Transfer", icon: "landmark",
+    text: "Send funds securely to bank accounts.",
+    long: "Deposit directly into a recipient's bank account, ideal for rent, tuition, salaries and supplier payments.",
+    features: ["Direct-to-bank deposits", "Fully traceable payments", "Higher transfer limits"],
+  },
+  {
+    title: "Mobile Money", icon: "smartphone",
+    text: "Transfer money to mobile wallets.",
+    long: "Top up mobile wallets instantly so family can pay bills, shop and send money on, straight from their phone.",
+    features: ["Instant wallet credit", "Major mobile networks", "SMS confirmation to the recipient"],
+  },
+  {
+    title: "Currency Exchange", icon: "exchange",
+    text: "Exchange currencies at competitive rates.",
+    long: "Convert between major currencies at transparent rates with no hidden margins, in branch or alongside a transfer.",
+    features: ["Transparent daily rates", "Major world currencies", "Quick in-branch service"],
+  },
+] as const;
+
+export const steps = [
+  { title: "Tell us where", text: "Choose the destination and how your recipient wants to be paid." },
+  { title: "Pay and confirm", text: "Pay securely and get a reference number straight away." },
+  { title: "Money arrives", text: "Your recipient collects cash, or the funds land in their account or wallet." },
+] as const;
 
 export const aboutImg = img("avanti-community", 900, 800);
+export const storyImg = img("avanti-story", 900, 700);
 
-// Placeholder slots: replace with partners you actually work with.
+export const stats = [
+  { value: "30+", label: "Countries reached" },
+  { value: "5,000+", label: "Payout locations" },
+  { value: "50+", label: "Partner banks & mobile wallets" },
+  { value: "24/7", label: "Customer support" },
+];
+
+export const timeline = [
+  { year: "Day one", title: "A single corridor", text: "We started by connecting one community with its families back home, built on personal relationships and word of mouth." },
+  { year: "Growing", title: "More corridors, more partners", text: "Agent partnerships and bank integrations opened new destinations and made cash, bank and mobile payouts available side by side." },
+  { year: "Today", title: "Digital-first and secure", text: "Modern identity checks, encrypted systems and real-time notifications now sit behind every transfer we process." },
+] as const;
+
+export const promise = [
+  { title: "Transparent FX rates", text: "You see the rate and every fee before you send. No hidden margins.", icon: "scale" },
+  { title: "Fast settlement", text: "Most transfers reach recipients within minutes, not days.", icon: "bolt" },
+  { title: "Data privacy", text: "Your information is encrypted and never sold to third parties.", icon: "lock" },
+  { title: "AML / KYC compliance", text: "Strict identity verification and monitoring keep the network safe.", icon: "badge" },
+] as const;
+
+export const values = [
+  { title: "Trust & Integrity", text: "We do what we say, and we are open about how we do it.", icon: "handshake" },
+  { title: "Speed & Reliability", text: "Every minute matters when family is waiting.", icon: "bolt" },
+  { title: "Regulatory Compliance", text: "We follow the rules that keep customers and the network protected.", icon: "badge" },
+  { title: "Customer-First Support", text: "Friendly, knowledgeable people who pick up when you call.", icon: "headset" },
+  { title: "Global Accessibility", text: "Cash, bank and mobile options so anyone can receive money.", icon: "globe" },
+] as const;
+
+export const locations = [
+  { city: "London", region: "United Kingdom", text: "Cash pickup and bank deposits through our UK payout partners." },
+  { city: "Nairobi", region: "Kenya", text: "Cash pickup and mobile wallet payouts across the city and beyond." },
+  { city: "Toronto", region: "Canada", text: "Send and collect with bank transfer and cash pickup options." },
+  { city: "Sydney", region: "Australia", text: "Fast transfers with bank deposit and cash pickup support." },
+];
+
+// Illustrative partner names shown in the marquee. Replace with the partners you actually work with.
 export const partners = [
-  "Partner One", "Partner Two", "Partner Three", "Partner Four",
-  "Partner Five", "Partner Six", "Partner Seven", "Partner Eight",
+  "Harbor Bank", "Sahel Mobile", "Meridian Pay", "Crescent Exchange",
+  "BlueNile Wallet", "Atlas Remit", "Northgate Trust", "Kora Financial",
 ];
