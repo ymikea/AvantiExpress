@@ -1,11 +1,12 @@
 # Avanti Express
 
-Static site built with Python + Jinja2.
+Next.js (App Router) + Tailwind CSS landing page.
 
 ```
-python -m venv .venv && .venv/bin/pip install -r build-requirements.txt
-.venv/bin/python build.py   # outputs to docs/
-python -m http.server -d docs
+npm install
+npm run dev     # http://localhost:3000
+npm run build
 ```
 
-Edit copy/images in `content.py`, layout in `templates/`, styles in `static/style.css`.
+Edit copy, contact details and images in `lib/content.ts`; layout in `app/page.tsx` and `components/`.
+Deploys on Vercel with no extra configuration.
