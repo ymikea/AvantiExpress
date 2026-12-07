@@ -12,8 +12,8 @@ export const site = {
   // Shown in the footer when not empty, e.g. "Licensed money service business · Reg. No. 123456"
   licence: "",
   hours: [
-    ["Sat – Thu", "8:00 AM – 6:00 PM"],
-    ["Fri", "Closed"],
+    ["Mon – Fri", "10:30 AM – 7:00 PM"],
+    ["Sat – Sun", "Closed"],
   ],
   social: [
     { label: "Facebook", href: "#" },
