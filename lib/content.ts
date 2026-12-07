@@ -5,10 +5,10 @@ const img = (seed: string, w = 800, h = 600) =>
 export const site = {
   name: "Avanti Express",
   tagline: "Fast, transparent money transfer for families and businesses.",
-  email: "hello@example.com",
-  phone: "+1 (555) 010-2030",
-  whatsapp: "15550102030",
-  address: "100 Harbor Way, Suite 4, Your City",
+  email: "Avantixpress@gmail.com",
+  phone: "206-420-8563",
+  whatsapp: "12064208563",
+  address: "245 SW 152nd St, Ste B, Burien, WA 98146",
   // Shown in the footer when not empty, e.g. "Licensed money service business · Reg. No. 123456"
   licence: "",
   hours: [
