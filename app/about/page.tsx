@@ -20,7 +20,7 @@ export default function About() {
         <div className={`${wrap} grid items-center gap-14 md:grid-cols-2`}>
           <div>
             <h2 className={h2}>About {site.name}</h2>
-            <p className="mt-4 text-slate-600">{site.name} is an international remittance company. Through a global payout network of banks, mobile wallets and cash pickup partners, we help customers send money to the people who matter most.</p>
+            <p className="mt-4 text-slate-600">{site.name} is an international remittance company. We send money from the United States to Ethiopia, Eritrea, Dubai, Uganda and South Sudan, helping customers support the people who matter most.</p>
             <p className="mt-3 text-slate-600">We support both family remittances and commercial payments, and we operate in line with the licensing, anti-money-laundering and customer-verification rules that apply to our business.</p>
             <Link href="/services" className="mt-6 inline-block font-extrabold text-teal hover:underline">Explore our services &raquo;</Link>
           </div>

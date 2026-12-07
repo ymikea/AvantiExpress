@@ -36,9 +36,9 @@ export default function Locations() {
       <section className="bg-[#F8FAFC] py-20">
         <div className={wrap}>
           <h2 className={`${h2} text-center`}>Where you can send</h2>
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="mt-10 flex flex-wrap justify-center gap-6">
             {locations.map((l) => (
-              <article key={l.city} className="rounded-3xl border border-slate-100 bg-white p-7 shadow-[0_10px_40px_-12px_rgba(15,23,42,0.15)]">
+              <article key={l.city} className="flex-[1_1_240px] max-w-xs rounded-3xl border border-slate-100 bg-white p-7 shadow-[0_10px_40px_-12px_rgba(15,23,42,0.15)]">
                 <span className="text-sm font-bold uppercase tracking-wider text-sun">{l.region}</span>
                 <h3 className="mt-1 text-2xl font-bold text-slate-900">{l.city}</h3>
                 <p className="mt-2 text-slate-600">{l.text}</p>

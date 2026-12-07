@@ -31,11 +31,13 @@ export const nav = [
 ];
 
 export const destinations = [
-  { name: "London", src: img("avanti-london", 1000, 800) },
-  { name: "Nairobi", src: img("avanti-nairobi", 1000, 800) },
-  { name: "Toronto", src: img("avanti-toronto", 1000, 800) },
-  { name: "Sydney", src: img("avanti-sydney", 1000, 800) },
+  { name: "Ethiopia", src: img("avanti-ethiopia", 1000, 800) },
+  { name: "Eritrea", src: img("avanti-eritrea", 1000, 800) },
+  { name: "Dubai", src: img("avanti-dubai", 1000, 800) },
+  { name: "Uganda", src: img("avanti-uganda", 1000, 800) },
+  { name: "South Sudan", src: img("avanti-southsudan", 1000, 800) },
 ];
+
 
 export const why = [
   { title: "Fast", text: "Transfers are available for pickup or deposit within minutes in most corridors.", icon: "bolt" },
@@ -61,7 +63,7 @@ export const services = [
     title: "Cash Pickup", icon: "banknote",
     text: "Collect cash from locations around the world.",
     long: "Recipients collect cash at a convenient payout location with a reference number and valid ID.",
-    features: ["Thousands of payout points", "Extended opening hours", "No bank account needed"],
+    features: ["Convenient payout points", "Extended opening hours", "No bank account needed"],
   },
   {
     title: "Bank Transfer", icon: "landmark",
@@ -93,9 +95,9 @@ export const aboutImg = img("avanti-community", 900, 800);
 export const storyImg = img("avanti-story", 900, 700);
 
 export const stats = [
-  { value: "30+", label: "Countries reached" },
-  { value: "5,000+", label: "Payout locations" },
-  { value: "50+", label: "Partner banks & mobile wallets" },
+  { value: "5", label: "Destinations served" },
+  { value: "Same-day", label: "Availability in most corridors" },
+  { value: "3", label: "Ways to pay out: cash, bank, mobile" },
   { value: "24/7", label: "Customer support" },
 ];
 
@@ -121,10 +123,11 @@ export const values = [
 ] as const;
 
 export const locations = [
-  { city: "London", region: "United Kingdom", text: "Cash pickup and bank deposits through our UK payout partners." },
-  { city: "Nairobi", region: "Kenya", text: "Cash pickup and mobile wallet payouts across the city and beyond." },
-  { city: "Toronto", region: "Canada", text: "Send and collect with bank transfer and cash pickup options." },
-  { city: "Sydney", region: "Australia", text: "Fast transfers with bank deposit and cash pickup support." },
+  { city: "Ethiopia", region: "East Africa", text: "Send money to family and businesses across Ethiopia." },
+  { city: "Eritrea", region: "East Africa", text: "Reliable transfers to loved ones in Eritrea." },
+  { city: "Dubai", region: "United Arab Emirates", text: "Fast transfers to Dubai for family and commercial payments." },
+  { city: "Uganda", region: "East Africa", text: "Send money to recipients across Uganda." },
+  { city: "South Sudan", region: "East Africa", text: "Get money to family and partners in South Sudan." },
 ];
 
 // Illustrative partner names shown in the marquee. Replace with the partners you actually work with.
