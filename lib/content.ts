@@ -8,7 +8,7 @@ export const site = {
   email: "Avantixpress@gmail.com",
   phone: "206-420-8563",
   whatsapp: "12064208563",
-  address: "245 SW 152nd St, Ste B, Burien, WA 98146",
+  address: "245 SW 152nd St, Ste B, Burien, WA 98166",
   // Shown in the footer when not empty, e.g. "Licensed money service business · Reg. No. 123456"
   licence: "",
   hours: [
