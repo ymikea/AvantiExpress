@@ -2,6 +2,9 @@
 const img = (seed: string, w = 800, h = 600) =>
   `https://picsum.photos/seed/${seed}/${w}/${h}`;
 
+// Unsplash photo by ID (redirects to the image file).
+const unsplash = (id: string) => `https://unsplash.com/photos/${id}/download?force=true`;
+
 export const site = {
   name: "Avanti Express",
   tagline: "Fast, transparent money transfer for families and businesses.",
@@ -31,11 +34,11 @@ export const nav = [
 ];
 
 export const destinations = [
-  { name: "Ethiopia", src: img("avanti-ethiopia", 1000, 800) },
-  { name: "Eritrea", src: img("avanti-eritrea", 1000, 800) },
-  { name: "Dubai", src: img("avanti-dubai", 1000, 800) },
-  { name: "Uganda", src: img("avanti-uganda", 1000, 800) },
-  { name: "South Sudan", src: img("avanti-southsudan", 1000, 800) },
+  { name: "Ethiopia", src: unsplash("-C5cJ41YPDg") },
+  { name: "Eritrea", src: unsplash("t85pKpB5Zf4") },
+  { name: "Dubai", src: unsplash("Fr6zexbmjmc") },
+  { name: "Uganda", src: unsplash("KWHsl_llyvc") },
+  { name: "South Sudan", src: unsplash("gzNz8Xjd5Kk") },
 ];
 
 
