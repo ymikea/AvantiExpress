@@ -6,10 +6,19 @@ import { Menu, X } from "lucide-react";
 import { nav, site } from "@/lib/content";
 
 export function Brand({ light = false }: { light?: boolean }) {
+  const [failed, setFailed] = useState(false);
   return (
-    <Link href="/" className={`flex items-center gap-2.5 text-lg font-extrabold ${light ? "text-white" : "text-slate-900"}`}>
-      <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-teal to-sun text-white">A</span>
-      {site.name}
+    <Link href="/" aria-label={site.name} className={`flex items-center gap-2.5 text-lg font-extrabold ${light ? "text-white" : "text-slate-900"}`}>
+      {failed ? (
+        <>
+          <span className="grid size-9 place-items-center rounded-xl bg-gradient-to-br from-teal to-sun text-white">A</span>
+          {site.name}
+        </>
+      ) : (
+        // Logo file lives at public/logo.jpg
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src="/logo.jpg" alt={site.name} onError={() => setFailed(true)} className="h-12 w-auto rounded-lg bg-black" />
+      )}
     </Link>
   );
 }
@@ -24,7 +33,7 @@ export default function Navbar() {
 
   return (
     <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/90 backdrop-blur-md">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-3.5">
+      <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-2.5">
         <Brand />
         <nav className="hidden items-center gap-8 font-semibold md:flex" aria-label="Main">
           {nav.map((n) => (
